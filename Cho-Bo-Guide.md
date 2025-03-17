@@ -1,4 +1,6 @@
 Welcome to the Gangbin1 wiki!
+
+
 #include <stdio.h>
 int main()
 {
